@@ -33,19 +33,32 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "Computer science master's student in Rostock, working as a research assistant on LLM agents "
-    "and on IoT sensor systems for animal health, and as a software engineer modernising the software "
-    "of a 920-berth marina. Comfortable from microcontroller firmware up to Django backends, and "
+    "Computer science master's student in Rostock, writing his thesis at Fraunhofer IGD on an AI-driven "
+    "personal firewall against communication fraud, working as a research assistant on IoT sensor systems "
+    "for animal health, and as an enterprise software engineer modernising the software of a 920-berth marina. Comfortable from microcontroller firmware up to Django backends, and "
     "most interested in systems that have to keep working outside a demo."
 )
 
 EXPERIENCE = [
     dict(
+        org="Fraunhofer IGD", url="https://www.igd.fraunhofer.de/",
+        role="Research Intern · Master's thesis",
+        when="Nov 2026 - Present", where="Rostock, Germany",
+        bullets=[
+            "Thesis topic: an AI-driven personal firewall that protects older adults from communication "
+            "fraud and digital identity manipulation.",
+            "Developing a real-time AI middleware prototype that combines NLP and computer vision to detect "
+            "social engineering, scams and visual privacy risks.",
+            "Building an interactive AI dialogue assistant and validating system latency and usability in "
+            "user studies.",
+        ],
+    ),
+    dict(
         org="Yachthafenresidenz Hohe Düne", url="https://www.hohe-duene.de/",
-        role="Software Engineer (IoT/ERP/POS)",
+        role="Enterprise Software Engineer",
         when="Jul 2026 - Present", where="Rostock, Germany",
         bullets=[
-            "Architecting, integrating and developing a new ERP/POS system, including migration to a new "
+            "Architecting, integrating and developing a new ERP/POS/MIS system, including migration to a new "
             "database, to replace a legacy platform and modernise operations for a 920-berth marina, the "
             "largest in Mecklenburg-Vorpommern and one of the largest in Germany, with the goal of creating "
             "a digital twin of the marina.",
@@ -70,11 +83,19 @@ EXPERIENCE = [
     dict(
         org="University of Rostock, Chair of Software Engineering",
         url="https://www.informatik.uni-rostock.de/lehrstuehle/am-institut-fuer-informatik-forts/software-engineering/",
-        role="Research Assistant", when="Dec 2025 - Present", where="Rostock, Germany",
+        role="Research Assistant", when="Dec 2025 - Nov 2026", where="Rostock, Germany",
         bullets=[
             "Researched, built and benchmarked custom AI agents for legacy code understanding across "
             "Python and Java codebases (AI4SE), and developed a Java2PlantUML tool.",
             "Built the evaluation dataset and implemented the system in Python on the Hugging Face stack.",
+        ],
+    ),
+    dict(
+        org="University of Rostock, Juniorstudium", url="https://www.uni-rostock.de/studium/studienorientierung/juniorstudium/",
+        role="Tutor", when="Sep 2026 - Present", where="Rostock, Germany",
+        bullets=[
+            "Teaching \"Introduction to Imperative Programming\" (C) in the summer semester 2027, standing in "
+            "for a fellow tutor.",
         ],
     ),
     dict(
@@ -100,6 +121,13 @@ EXPERIENCE = [
             "Taught 30+ prospective computer science students per semester in AI basics, mathematics, "
             "logic and programming: tutorials, exercise sessions and hands-on labs.",
             "Wrote the course materials.",
+        ],
+    ),
+    dict(
+        org="Freelance", url=None,
+        role="Web Developer & IT Specialist", when="Feb 2022 - Oct 2023", where="Remote",
+        bullets=[
+            "Developed, set up and managed websites for small businesses and clubs.",
         ],
     ),
 ]
@@ -156,8 +184,9 @@ OPEN_SOURCE = [
 ]
 
 EDUCATION = [
-    ("University of Rostock", "M.Sc. Computer Science, focus on AI, software engineering and IoT",
-     "Oct 2025 - Present", "Current average 1.7 (German scale); expected Apr 2027"),
+    ("University of Rostock", "M.Sc. Computer Science, focus on cloud computing, cybersecurity and network "
+     "security, AI, cyber-physical systems and computer architectures for AI",
+     "Oct 2025 - Present", "Current average 1.6 (German scale); expected Apr 2027"),
     ("University of Rostock", "B.Sc. Computer Science",
      "Oct 2020 - Oct 2025", "Final grade 2.4, thesis 1.3; extended while working to support family"),
     ("Schulcampus Evershagen, Rostock", "Abitur", "until Jun 2020", None),
@@ -174,7 +203,7 @@ SKILLS = [
 VOLUNTEERING = (
     "NALA AI: open-source developer on AI-assisted water monitoring, shown at re:publica 2026. "
     "BYTE Challenge: free online STEM courses for disadvantaged school students, under the Gesellschaft "
-    "für Informatik. Student council (StuRa), University of Rostock. Member, Gesellschaft für Informatik e.V."
+    "für Informatik. Student council (StuRa), University of Rostock: elected faculty representative, 37th term, Digital Affairs committee. Member, Gesellschaft für Informatik e.V."
 )
 
 M = 15          # page margin, mm
@@ -342,6 +371,9 @@ def build():
 #   Top 3 of 300+ participants ......................... Jan's own CV
 #   30+ pupils per semester ............................ Jan, this session
 #   grades 1.7 / 2.4 / 1.3 ............................. Jan, this session + his CV
+#   (updated 2026-11-20 from Jan's LinkedIn profile: M.Sc. average now 1.6 and new focus areas;
+#    Fraunhofer IGD master's thesis, Juniorstudium tutor SoSe27, freelance web work,
+#    Hohe Duene title/ERP-POS-MIS, AI4SE end date Nov 2026, StuRa term and committee)
 # Deliberately NOT claimed: "one of Germany's biggest private marinas" (no source says this);
 # any Juniorstudium head-count (the university publishes none).
 
