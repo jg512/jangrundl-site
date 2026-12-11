@@ -13,7 +13,8 @@ from fpdf import FPDF
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "cv" / "Jan_Grundl_CV.pdf"
-FONTS = Path("/usr/share/fonts/truetype/lato")
+import os
+FONTS = Path(os.environ.get("CV_FONTS", "/usr/share/fonts/truetype/lato"))
 
 INK = (26, 26, 23)
 SOFT = (74, 72, 66)
@@ -22,7 +23,7 @@ ACCENT = (45, 90, 61)
 RULE = (206, 202, 194)
 
 NAME = "Jan Victornino Grundl"
-TAGLINE = "M.Sc. Computer Science student · AI, software engineering, IoT"
+TAGLINE = "Software Engineer · M.Sc. Computer Science student · Python, embedded & IoT, applied AI"
 CONTACT = [
     ("janvictorninogrundl@gmail.com", "mailto:janvictorninogrundl@gmail.com"),
     ("jangrundl.de", "https://www.jangrundl.de"),
@@ -33,17 +34,18 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "Computer science master's student in Rostock, writing his thesis at Fraunhofer IGD on an AI-driven "
-    "personal firewall against communication fraud, working as a research assistant on IoT sensor systems "
-    "for animal health, and as an enterprise software engineer modernising the software of a 920-berth marina. Comfortable from microcontroller firmware up to Django backends, and "
+    "Software engineer and computer science master's student in Rostock. Working as a research assistant on "
+    "IoT sensor systems for animal health and as a software engineer replacing the management software of a "
+    "920-berth marina; master's thesis at Fraunhofer IGD on an AI-based personal firewall against scams "
+    "from January 2027. Open to full-time roles from January 2027. Comfortable from microcontroller firmware up to Django backends, and "
     "most interested in systems that have to keep working outside a demo."
 )
 
 EXPERIENCE = [
     dict(
         org="Fraunhofer IGD", url="https://www.igd.fraunhofer.de/",
-        role="Research Intern · Master's thesis",
-        when="Nov 2026 - Present", where="Rostock, Germany",
+        role="Master's thesis",
+        when="From Jan 2027", where="Rostock, Germany",
         bullets=[
             "Thesis topic: an AI-driven personal firewall that protects older adults from communication "
             "fraud and digital identity manipulation.",
@@ -55,7 +57,7 @@ EXPERIENCE = [
     ),
     dict(
         org="Yachthafenresidenz Hohe Düne", url="https://www.hohe-duene.de/",
-        role="Enterprise Software Engineer",
+        role="Software Engineer",
         when="Jul 2026 - Present", where="Rostock, Germany",
         bullets=[
             "Architecting, integrating and developing a new ERP/POS/MIS system, including migration to a new "
@@ -94,8 +96,8 @@ EXPERIENCE = [
         org="University of Rostock, Juniorstudium", url="https://www.uni-rostock.de/studium/studienorientierung/juniorstudium/",
         role="Tutor", when="Sep 2026 - Present", where="Rostock, Germany",
         bullets=[
-            "Teaching \"Introduction to Imperative Programming\" (C) in the summer semester 2027, standing in "
-            "for a fellow tutor.",
+            "Teaching \"Introduction to Imperative Programming\" (C) to school students in the summer "
+            "semester 2027.",
         ],
     ),
     dict(
@@ -118,8 +120,8 @@ EXPERIENCE = [
         org="University of Rostock, Juniorstudium", url="https://www.uni-rostock.de/studium/studienorientierung/juniorstudium/",
         role="Tutor", when="Sep 2023 - Nov 2025", where="Rostock, Germany",
         bullets=[
-            "Taught 30+ prospective computer science students per semester in AI basics, mathematics, "
-            "logic and programming: tutorials, exercise sessions and hands-on labs.",
+            "Planned and taught courses for 30+ school students per semester: Introduction to Mathematics, "
+            "Introduction to Programming (C and Python) and Logic.",
             "Wrote the course materials.",
         ],
     ),
@@ -141,7 +143,7 @@ PROJECTS = [
             "master's students; one of 13 practice partners and 60+ students in the 2026 cohort.",
             "Designed a vendor-independent telematics concept for 138 vehicles over OBD dongles, keeping "
             "the data in-house; delivered a 40+ page specification with a cost-benefit calculation, "
-            "CO₂ estimate and rollout plan.",
+            "CO2 estimate and rollout plan.",
         ],
     ),
     dict(
@@ -186,9 +188,9 @@ OPEN_SOURCE = [
 EDUCATION = [
     ("University of Rostock", "M.Sc. Computer Science, focus on cloud computing, cybersecurity and network "
      "security, AI, cyber-physical systems and computer architectures for AI",
-     "Oct 2025 - Present", "Current average 1.6 (German scale); expected Apr 2027"),
+     "Oct 2025 - Present", "Current average 1.6 (German scale); expected mid-2027"),
     ("University of Rostock", "B.Sc. Computer Science",
-     "Oct 2020 - Oct 2025", "Final grade 2.4, thesis 1.3; extended while working to support family"),
+     "Oct 2020 - Oct 2025", "Thesis grade 1.3; extended while working to support family"),
     ("Schulcampus Evershagen, Rostock", "Abitur", "until Jun 2020", None),
 ]
 
@@ -197,7 +199,7 @@ SKILLS = [
     ("ML & AI", "PyTorch, OpenCV, Hugging Face, LLM agents, MCP, ReAct prompting, CVAT"),
     ("Backend & Data", "Django, PostgreSQL, SQLite, MongoDB"),
     ("Embedded & Tools", "ESP32, Arduino, Raspberry Pi, Linux, Docker, Git"),
-    ("Spoken", "German (native), English (C1), Spanish (basic)"),
+    ("Spoken", "German (native), English (C1)"),
 ]
 
 VOLUNTEERING = (
@@ -370,10 +372,12 @@ def build():
 #   13 practice partners, 60+ students ................. thefutureliving.com
 #   Top 3 of 300+ participants ......................... Jan's own CV
 #   30+ pupils per semester ............................ Jan, this session
-#   grades 1.7 / 2.4 / 1.3 ............................. Jan, this session + his CV
+#   grades 1.6 / thesis 1.3 ............................ Jan's LinkedIn profile (B.Sc. final grade deliberately left out)
 #   (updated 2026-11-20 from Jan's LinkedIn profile: M.Sc. average now 1.6 and new focus areas;
 #    Fraunhofer IGD master's thesis, Juniorstudium tutor SoSe27, freelance web work,
 #    Hohe Duene title/ERP-POS-MIS, AI4SE end date Nov 2026, StuRa term and committee)
+#   (updated 2026-12-12 from Jan's LinkedIn profile: title Software Engineer, thesis starts Jan 2027,
+#    master's expected mid-2027, B.Sc. final grade and Spanish removed, Juniorstudium course list)
 # Deliberately NOT claimed: "one of Germany's biggest private marinas" (no source says this);
 # any Juniorstudium head-count (the university publishes none).
 
