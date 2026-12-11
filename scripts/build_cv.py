@@ -148,7 +148,7 @@ PROJECTS = [
     ),
     dict(
         org="AI Hackathon, Cheftreff Hamburg", url=None,
-        role="Case by Finanz Informatik · Top 3 of 300+ participants", when="Apr 2026",
+        role="Case by Finanz Informatik · Top 3 of the case", when="Apr 2026",
         bullets=[
             "\"Aline\", an AI assistant wired into Jira, GitHub and Teams that helps the business side with "
             "requirements during development.",
@@ -370,7 +370,7 @@ def build():
 #   920 berths / marina size claims .................... Jan's LinkedIn profile, 2026-09-03
 #   138 vehicles, 40+ page specification, team of 5 .... Jan's own CV (cv_jan_grundl.pdf)
 #   13 practice partners, 60+ students ................. thefutureliving.com
-#   Top 3 of 300+ participants ......................... Jan's own CV
+#   Top 3 of the case .................................. Jan's LinkedIn profile, 2026-12-12
 #   30+ pupils per semester ............................ Jan, this session
 #   grades 1.6 / thesis 1.3 ............................ Jan's LinkedIn profile (B.Sc. final grade deliberately left out)
 #   (updated 2026-11-20 from Jan's LinkedIn profile: M.Sc. average now 1.6 and new focus areas;
