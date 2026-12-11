@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title id="pageTitle">Jan Victornino Grundl</title>
-  <meta name="description" id="pageMetaDesc" content="Jan Victornino Grundl, computer science master's student and research assistant in Rostock. LLM agents, IoT sensor systems, software engineering." />
+  <meta name="description" id="pageMetaDesc" content="Jan Victornino Grundl, software engineer and computer science master's student in Rostock. Python, embedded and IoT, applied AI." />
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="Jan Victornino Grundl" />
   <meta property="og:locale" content="en_GB" />
   <meta property="og:title" content="Jan Victornino Grundl" />
-  <meta property="og:description" content="Research assistant and software engineer in Rostock. LLM agents, IoT sensor systems, software engineering." />
+  <meta property="og:description" content="Software engineer and computer science master's student in Rostock. Python, embedded and IoT, applied AI." />
   <meta property="og:url" content="https://www.jangrundl.de/" />
   <meta property="og:image" content="https://www.jangrundl.de/assets/img/og-card.png" />
   <meta property="og:image:type" content="image/png" />
@@ -25,7 +25,7 @@
   <meta property="og:image:alt" content="Business card: Jan Victornino Grundl, research assistant and software engineer, Rostock, Germany." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Jan Victornino Grundl" />
-  <meta name="twitter:description" content="Research assistant and software engineer in Rostock. LLM agents, IoT sensor systems, software engineering." />
+  <meta name="twitter:description" content="Software engineer and computer science master's student in Rostock. Python, embedded and IoT, applied AI." />
   <meta name="twitter:image" content="https://www.jangrundl.de/assets/img/og-card.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -767,12 +767,33 @@
 
     <div class="grid grid-2">
       <article class="card">
-        <img class="card-media" src="assets/img/cards/fablr.jpg" alt="A wall of library bookshelves" loading="lazy" width="900" height="375" />
+        <img class="card-media" src="assets/img/cards/iot.jpg" alt="A calf standing in a barn" loading="lazy" width="900" height="375" />
         <div class="card-head">
-          <h3>fablr</h3>
-          <span class="card-meta" data-i18n="proj.fablr.meta">Mobile app, 2026</span>
+          <h3 data-i18n="proj.iot.title">Calf health sensing</h3>
+          <span class="card-meta" data-i18n="proj.iot.meta">Research, ongoing</span>
         </div>
-        <p data-i18n="proj.fablr.desc">A book app I&rsquo;m building for people who spend more time picking a book than reading one. It matches on what a story is actually about, not on its cover. Built with React Native and Supabase.</p>
+        <p data-i18n="proj.iot.desc">A &ldquo;smart jacket&rdquo; for calves that picks up breathing problems early, using microphones and motion sensors on Arduino and Raspberry Pi hardware. I work on the sensors, the data pipeline and the processing. Part of the EU-funded KI-Tierwohl project and tested in a real barn.</p>
+        <div class="card-foot"><a class="card-link" href="https://ki-tierwohl.de/" target="_blank" rel="noopener noreferrer" data-i18n="proj.iot.link">About KI-Tierwohl</a></div>
+      </article>
+
+      <article class="card">
+        <img class="card-media" src="assets/img/cards/omnet.jpg" alt="A quadcopter drone in flight against the sky" loading="lazy" width="900" height="375" />
+        <div class="card-head">
+          <h3 data-i18n="proj.drone.title">Drone tracking on small hardware</h3>
+          <span class="card-meta" data-i18n="proj.drone.meta">Hackathon, 2026</span>
+        </div>
+        <p data-i18n="proj.drone.desc">Built with my team at the defence tech hackathon EDTH Berlin 2026: a Python library that finds and follows small drones with ordinary cameras. No GPU, a 140 KB neural network, and 3D tracking across several cameras. At the hackathon it ran on a Raspberry Pi 4 with four cameras.</p>
+        <div class="card-foot"><a class="card-link" href="https://github.com/jg512/drone-track-core-public" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <img class="card-media" src="assets/img/cards/rfid.jpg" alt="A glass RFID transponder tag with its copper antenna coil" loading="lazy" width="900" height="375" />
+        <div class="card-head">
+          <h3>rfidpoll</h3>
+          <span class="card-meta" data-i18n="proj.rfid.meta">Open source, 2026</span>
+        </div>
+        <p data-i18n="proj.rfid.desc">A command-line tool that collects tag reads from FEIG RFID readers and writes them to CSV. The main goal is that no read is ever lost. I wrote it for the KI-Tierwohl project; it is published by the FBN and runs unattended as a systemd service.</p>
+        <div class="card-foot"><a class="card-link" href="https://github.com/FBN-Dummerstorf/rfidpoll" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
       </article>
 
       <article class="card">
@@ -786,16 +807,6 @@
       </article>
 
       <article class="card">
-        <img class="card-media" src="assets/img/cards/care.jpg" alt="A patient monitor showing vital-sign waveforms" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3 data-i18n="proj.care.title">Vitals from video</h3>
-          <span class="card-meta" data-i18n="proj.care.meta">Hackathon, Jul 2026</span>
-        </div>
-        <p data-i18n="proj.care.desc">Built at the Healthcare Hackathon Berlin on a case with caire: a prototype that estimates vital signs from ordinary video (remote PPG) and uses an LLM to check them against the patient history and raise an alert.</p>
-        <div class="card-foot"><a class="card-link" href="https://caire.ai/" target="_blank" rel="noopener noreferrer">caire.ai</a></div>
-      </article>
-
-      <article class="card">
         <img class="card-media" src="assets/img/cards/aline.jpg" alt="Source code on a computer monitor" loading="lazy" width="900" height="375" />
         <div class="card-head">
           <h3>Aline AI Core</h3>
@@ -806,72 +817,12 @@
       </article>
 
       <article class="card">
-        <img class="card-media" src="assets/img/cards/iot.jpg" alt="A calf standing in a barn" loading="lazy" width="900" height="375" />
+        <img class="card-media" src="assets/img/cards/fablr.jpg" alt="A wall of library bookshelves" loading="lazy" width="900" height="375" />
         <div class="card-head">
-          <h3 data-i18n="proj.iot.title">Calf health sensing</h3>
-          <span class="card-meta" data-i18n="proj.iot.meta">Research, ongoing</span>
+          <h3>fablr</h3>
+          <span class="card-meta" data-i18n="proj.fablr.meta">Mobile app, 2026</span>
         </div>
-        <p data-i18n="proj.iot.desc">A &ldquo;smart jacket&rdquo; for calves that picks up breathing problems early, using microphones and motion sensors on Arduino and Raspberry Pi hardware. I work on the sensors, the data pipeline and the processing. Part of the EU-funded KI-Tierwohl project and tested in a real barn.</p>
-        <div class="card-foot"><a class="card-link" href="https://ki-tierwohl.de/" target="_blank" rel="noopener noreferrer" data-i18n="proj.iot.link">About KI-Tierwohl</a></div>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/omnet.jpg" alt="A quadcopter drone in flight against the sky" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3 data-i18n="proj.omnet.title">Drones over 5G, simulated</h3>
-          <span class="card-meta" data-i18n="proj.omnet.meta">Network modelling, 2025</span>
-        </div>
-        <p data-i18n="proj.omnet.desc">A group project in the master&rsquo;s: a C++ simulation of a drone swarm that streams video over a 5G network, built with OMNeT++, INET and Simu5G. We looked at swarm behaviour, video transmission and how the network holds up.</p>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/arbiter.jpg" alt="A stethoscope on a plain background" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3>ArbiterMed-MCP</h3>
-          <span class="card-meta" data-i18n="proj.arbiter.meta">Agent tooling, Apr 2026</span>
-        </div>
-        <p data-i18n="proj.arbiter.desc">An MCP server that turns a general AI model into a careful assistant for medical research. It pulls the statistics out of papers as structured data and rates how directly a study answers the question. No dependencies.</p>
-        <div class="card-foot"><a class="card-link" href="https://github.com/jg512/ArbiterMed-MCP" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/nano.jpg" alt="A neural network drawn around a chip" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3>nano-gpt2</h3>
-          <span class="card-meta" data-i18n="proj.nano.meta">Learning project, Apr 2026</span>
-        </div>
-        <p data-i18n="proj.nano.desc">A GPT-2-style language model written from scratch in PyTorch, to understand how it really works: embeddings, attention, training and text generation. Built for learning, not for scale.</p>
-        <div class="card-foot"><a class="card-link" href="https://github.com/jg512/nano-gpt2" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/esp.jpg" alt="An ESP32 development board" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3 data-i18n="proj.esp.title">ESP32 encrypted chat</h3>
-          <span class="card-meta" data-i18n="proj.esp.meta">Hardware, 2026</span>
-        </div>
-        <p data-i18n="proj.esp.desc">Two ESP32 boards that send each other encrypted, authenticated messages directly. No Wi-Fi router, no internet, nothing in between.</p>
-        <div class="card-foot"><a class="card-link" href="https://github.com/jg512/esp32-p2p-chat" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/fritz.jpg" alt="The circuit board of a FRITZ!Box 7490" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3 data-i18n="proj.fritz.title">FRITZ!Box 7490 teardown</h3>
-          <span class="card-meta" data-i18n="proj.fritz.meta">Security research, 2026</span>
-        </div>
-        <p data-i18n="proj.fritz.desc">I took apart the firmware of my own router. During boot it accepts an unsigned image over FTP before any login, which is enough to recover stored credentials if you have the device in your hands. Claude Code helped me read the firmware.</p>
-        <div class="card-foot"><span class="card-meta" data-i18n="proj.fritz.note">Personal hardware, write-up on request</span></div>
-      </article>
-
-      <article class="card">
-        <img class="card-media" src="assets/img/cards/rfid.jpg" alt="A glass RFID transponder tag with its copper antenna coil" loading="lazy" width="900" height="375" />
-        <div class="card-head">
-          <h3>rfidpoll</h3>
-          <span class="card-meta" data-i18n="proj.rfid.meta">Open source, 2026</span>
-        </div>
-        <p data-i18n="proj.rfid.desc">A command-line tool that collects tag reads from FEIG RFID readers and writes them to CSV. The main goal is that no read is ever lost. I wrote it for the KI-Tierwohl project; it is published by the FBN and runs unattended as a systemd service.</p>
-        <div class="card-foot"><a class="card-link" href="https://github.com/FBN-Dummerstorf/rfidpoll" target="_blank" rel="noopener noreferrer" data-i18n="proj.github">View on GitHub</a></div>
+        <p data-i18n="proj.fablr.desc">A book app I&rsquo;m building for people who spend more time picking a book than reading one. It matches on what a story is actually about, not on its cover. Built with React Native and Supabase.</p>
       </article>
     </div>
   </div>
@@ -1047,7 +998,6 @@
         <div class="cv-org"><a href="https://www.uni-rostock.de/" target="_blank" rel="noopener noreferrer" data-i18n="cv.uniRostock">University of Rostock</a></div>
         <ul class="cv-desc">
           <li data-i18n="cv.ed2.b1">Focus on software engineering, process modelling, database applications and IoT. Bachelor&rsquo;s thesis (grade 1.3) on ethical challenges in the development of artificial general intelligence, seen from the side of algorithm and data ethics.</li>
-          <li data-i18n="cv.ed2.b2">Extended past the standard seven semesters while working alongside it to help support my family.</li>
         </ul>
       </div>
     </div>
@@ -1189,14 +1139,9 @@
       <ul>
         <li><b>fablr</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Library_stacks_of_books_and_bookshelf.jpg" target="_blank" rel="noopener noreferrer">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons</li>
         <li><b>Nordwasser telematics</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Geisenheim_-_Wasserwerk.jpg" target="_blank" rel="noopener noreferrer">Oliver Abels (SBT)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons</li>
-        <li><b>Vitals from video</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg" target="_blank" rel="noopener noreferrer">James Stenberg</a>, Public domain, via Wikimedia Commons</li>
         <li><b>Aline AI Core</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Markus Spiske</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via Wikimedia Commons</li>
         <li><b>Calf health sensing</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Calf_in_a_barn_2019_G1.jpg" target="_blank" rel="noopener noreferrer">George Chernilevsky</a>, Public domain, via Wikimedia Commons</li>
-        <li><b>Drones over 5G</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg" target="_blank" rel="noopener noreferrer">Josh Sorenson</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via Wikimedia Commons</li>
-        <li><b>ArbiterMed-MCP</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg" target="_blank" rel="noopener noreferrer">Jacek Halicki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons</li>
-        <li><b>nano-gpt2</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg" target="_blank" rel="noopener noreferrer">mikemacmarketing</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons</li>
-        <li><b>ESP32 encrypted chat</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:ESP32_Espressif_ESP-WROOM-32_Dev_Board.jpg" target="_blank" rel="noopener noreferrer">Ubahnverleih</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via Wikimedia Commons</li>
-        <li><b>FRITZ!Box 7490</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:FRITZ!Box_7490_-_board-4152.jpg" target="_blank" rel="noopener noreferrer">Raimond Spekking</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons</li>
+        <li><b>Drone tracking</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg" target="_blank" rel="noopener noreferrer">Josh Sorenson</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via Wikimedia Commons</li>
         <li><b>rfidpoll</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:RFID_125_kHz_Glass_Tag_1.jpg" target="_blank" rel="noopener noreferrer">Flollie</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons</li>
         <li><b>NALA-AI</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:Warnow_in_Ruehn_01.jpg" target="_blank" rel="noopener noreferrer">Unukorno</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons</li>
         <li><b>BYTE Challenge</b> &mdash; <a href="https://commons.wikimedia.org/wiki/File:BBC_micro_bit_(25074666452).jpg" target="_blank" rel="noopener noreferrer">Les Pounder</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>, via Wikimedia Commons</li>
@@ -1418,7 +1363,7 @@
   var i18n = {
     en: {
       pageTitle: "Jan Victornino Grundl",
-      pageMetaDesc: "Jan Victornino Grundl, computer science master's student and research assistant in Rostock. LLM agents, IoT sensor systems, software engineering.",
+      pageMetaDesc: "Jan Victornino Grundl, software engineer and computer science master's student in Rostock. Python, embedded and IoT, applied AI.",
       "nav.about": "About",
       "nav.projects": "Projects",
       "nav.cv": "CV",
@@ -1446,6 +1391,9 @@
       "projects.label": "Work",
       "projects.title": "Selected projects",
       "proj.github": "View on GitHub",
+      "proj.drone.title": "Drone tracking on small hardware",
+      "proj.drone.meta": "Hackathon, 2026",
+      "proj.drone.desc": "Built with my team at the defence tech hackathon EDTH Berlin 2026: a Python library that finds and follows small drones with ordinary cameras. No GPU, a 140 KB neural network, and 3D tracking across several cameras. At the hackathon it ran on a Raspberry Pi 4 with four cameras.",
       "proj.fablr.meta": "Mobile app, 2026",
       "proj.fablr.desc": "A book app I&rsquo;m building for people who spend more time picking a book than reading one. It matches on what a story is actually about, not on its cover. Built with React Native and Supabase.",
       "proj.care.title": "Vitals from video",
@@ -1580,7 +1528,7 @@
     },
     de: {
       pageTitle: "Jan Victornino Grundl",
-      pageMetaDesc: "Jan Victornino Grundl, Informatik-Masterstudent und studentische Hilfskraft in Rostock. LLM-Agenten, IoT-Sensorik, Softwaretechnik.",
+      pageMetaDesc: "Jan Victornino Grundl, Software Engineer und Informatik-Masterstudent in Rostock. Python, Embedded und IoT, angewandte KI.",
       "nav.about": "&Uuml;ber mich",
       "nav.projects": "Projekte",
       "nav.cv": "Lebenslauf",
@@ -1608,6 +1556,9 @@
       "projects.label": "Arbeit",
       "projects.title": "Ausgew&auml;hlte Projekte",
       "proj.github": "Auf GitHub ansehen",
+      "proj.drone.title": "Drohnen-Tracking auf kleiner Hardware",
+      "proj.drone.meta": "Hackathon, 2026",
+      "proj.drone.desc": "Mit meinem Team beim Defence-Tech-Hackathon EDTH Berlin 2026 gebaut: eine Python-Bibliothek, die kleine Drohnen mit gew&ouml;hnlichen Kameras findet und verfolgt. Keine GPU, ein neuronales Netz von 140 KB und 3D-Tracking &uuml;ber mehrere Kameras. Beim Hackathon lief sie auf einem Raspberry Pi 4 mit vier Kameras.",
       "proj.fablr.meta": "Mobile App, 2026",
       "proj.fablr.desc": "Eine Buch-App, die ich f&uuml;r Menschen baue, die l&auml;nger ein Buch aussuchen als lesen. Sie schl&auml;gt B&uuml;cher nach dem vor, worum es in der Geschichte wirklich geht, nicht nach dem Cover. Gebaut mit React Native und Supabase.",
       "proj.care.title": "Vitalwerte aus Video",

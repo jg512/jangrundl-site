@@ -47,12 +47,8 @@ EXPERIENCE = [
         role="Master's thesis",
         when="From Jan 2027", where="Rostock, Germany",
         bullets=[
-            "Thesis topic: an AI-driven personal firewall that protects older adults from communication "
-            "fraud and digital identity manipulation.",
-            "Developing a real-time AI middleware prototype that combines NLP and computer vision to detect "
-            "social engineering, scams and visual privacy risks.",
-            "Building an interactive AI dialogue assistant and validating system latency and usability in "
-            "user studies.",
+            "An AI-based \"personal firewall\" that helps older adults spot scam calls, phishing and manipulated images before they fall for them.",
+            "Building a prototype that analyses language and images in real time, and testing with real users how fast and how usable it is.",
         ],
     ),
     dict(
@@ -60,12 +56,8 @@ EXPERIENCE = [
         role="Software Engineer",
         when="Jul 2026 - Present", where="Rostock, Germany",
         bullets=[
-            "Architecting, integrating and developing a new ERP/POS/MIS system, including migration to a new "
-            "database, to replace a legacy platform and modernise operations for a 920-berth marina, the "
-            "largest in Mecklenburg-Vorpommern and one of the largest in Germany, with the goal of creating "
-            "a digital twin of the marina.",
-            "Handling end-to-end requirements engineering, working directly with management and stakeholders "
-            "to translate business operations into the technical migration roadmap.",
+            "Replacing the marina's old management software with a new system for berths, billing and the till, and moving the existing data into a new database. With 920 berths it is the largest marina in Mecklenburg-Vorpommern.",
+            "Working out the requirements directly with the staff and the owner, then building it. The long-term idea is a digital twin of the marina.",
         ],
     ),
     dict(
@@ -73,13 +65,9 @@ EXPERIENCE = [
         role="Research Assistant · KI-TIERWOHL, work package AP 6",
         when="Feb 2026 - Present", where="Rostock, Germany",
         bullets=[
-            "Work package AP 6 (technologies for welfare recognition) of KI-TIERWOHL, a €5 million "
-            "excellence-research consortium of eight work packages, "
-            "funded from the ERDF programme of Mecklenburg-Vorpommern; seven consortium partners and four associated partners.",
-            "Built the calf smart jacket: detects respiratory problems in calves from audio and "
-            "accelerometer data, using contactless welfare indicators.",
-            "Ran measurement campaigns at consortium partner FBN Dummerstorf; built the data pipelines, "
-            "annotation and ML workflows in PyTorch, OpenCV and CVAT.",
+            "Building a \"smart jacket\" for calves that picks up breathing problems early from microphone and motion-sensor data, on Arduino and Raspberry Pi hardware.",
+            "Looking after the IT setup for barn experiments at FBN Dummerstorf, for example the RFID readers that log how the animals move; data pipelines, annotation and ML workflows in PyTorch, OpenCV and CVAT.",
+            "Part of KI-TIERWOHL, an EU-funded (ERDF) research consortium on animal welfare in Mecklenburg-Vorpommern.",
         ],
     ),
     dict(
@@ -87,9 +75,8 @@ EXPERIENCE = [
         url="https://www.informatik.uni-rostock.de/lehrstuehle/am-institut-fuer-informatik-forts/software-engineering/",
         role="Research Assistant", when="Dec 2025 - Nov 2026", where="Rostock, Germany",
         bullets=[
-            "Researched, built and benchmarked custom AI agents for legacy code understanding across "
-            "Python and Java codebases (AI4SE), and developed a Java2PlantUML tool.",
-            "Built the evaluation dataset and implemented the system in Python on the Hugging Face stack.",
+            "Built and benchmarked AI agents that help developers find their way around legacy Python and Java codebases (AI4SE).",
+            "Wrote a small tool that turns Java code into PlantUML diagrams and built the evaluation dataset; Python on the Hugging Face stack.",
         ],
     ),
     dict(
@@ -104,16 +91,14 @@ EXPERIENCE = [
         org="Ossinity GmbH", url="https://de.linkedin.com/company/ossinity",
         role="AI Developer", when="Nov 2025 - Jun 2026", where="Rostock, Germany",
         bullets=[
-            "Annotated MRI scans in 3D Slicer for AI-assisted cancer detection, and ran evaluation and "
-            "testing in Python.",
+            "Helped build medical AI systems at a Rostock startup: prepared and annotated the datasets (MRI scans in 3D Slicer), then tested and benchmarked the models in Python.",
         ],
     ),
     dict(
         org="University of Rostock, Chair of Integrated Systems", url=None,
         role="Teaching Assistant", when="May 2025 - Nov 2025", where="Rostock, Germany",
         bullets=[
-            "Planned, recorded and edited modular teaching videos on computer architecture for reusable "
-            "course formats.",
+            "Planned and produced teaching videos on the basics of computer architecture.",
         ],
     ),
     dict(
@@ -129,37 +114,35 @@ EXPERIENCE = [
         org="Freelance", url=None,
         role="Web Developer & IT Specialist", when="Feb 2022 - Oct 2023", where="Remote",
         bullets=[
-            "Developed, set up and managed websites for small businesses and clubs.",
+            "Built and looked after websites for small businesses and clubs.",
         ],
     ),
 ]
 
 PROJECTS = [
     dict(
+        org="EDTH Berlin 2026, defence tech hackathon", url="https://github.com/jg512/drone-track-core-public",
+        role="Drone tracking · 3rd place in the PLATH RF fingerprinting challenge", when="2026",
+        bullets=[
+            "Drone tracking: a Python library that finds and follows small drones with ordinary cameras. No GPU, a 140 KB "
+            "neural network and Kalman-based 3D tracking across several cameras; ran on a Raspberry Pi 4 at the hackathon.",
+            "RF fingerprinting: tells handheld FM radios apart from short I/Q recordings, with classical signal "
+            "processing instead of a neural network.",
+        ],
+    ),
+    dict(
         org="Summer of Solutions · The Future Living and Fraunhofer IGP", url="https://www.thefutureliving.com/summer-of-solutions-en/",
         role="Practice-transfer project with Nordwasser GmbH", when="Apr 2026 - Jul 2026",
         bullets=[
-            "Responsible for technical concept, architecture and data protection in a team of five "
-            "master's students; one of 13 practice partners and 60+ students in the 2026 cohort.",
-            "Designed a vendor-independent telematics concept for 138 vehicles over OBD dongles, keeping "
-            "the data in-house; delivered a 40+ page specification with a cost-benefit calculation, "
-            "CO2 estimate and rollout plan.",
+            "A university module with a real client: fleet telematics concept for 138 vehicles over OBD dongles, with the data kept in-house. Responsible for the technical side and data protection in a team of five.",
+            "Delivered a 40+ page specification with a cost-benefit calculation, CO2 estimate and rollout plan, and pitched it to the company.",
         ],
     ),
     dict(
         org="AI Hackathon, Cheftreff Hamburg", url=None,
         role="Case by Finanz Informatik · Top 3 of the case", when="Apr 2026",
         bullets=[
-            "\"Aline\", an AI assistant wired into Jira, GitHub and Teams that helps the business side with "
-            "requirements during development.",
-        ],
-    ),
-    dict(
-        org="Healthcare Hackathon Berlin", url=None,
-        role="Case with caire", when="Jul 2026",
-        bullets=[
-            "Estimated vital parameters from video (remote PPG), with LLM-based evaluation and alerting "
-            "tied into the patient history.",
+            "\"Aline\", a prototype built in 24 hours that helps non-developers understand a codebase and turn a rough feature idea into Jira tickets or a pull request.",
         ],
     ),
 ]
@@ -376,6 +359,8 @@ def build():
 #   (updated 2026-11-20 from Jan's LinkedIn profile: M.Sc. average now 1.6 and new focus areas;
 #    Fraunhofer IGD master's thesis, Juniorstudium tutor SoSe27, freelance web work,
 #    Hohe Duene title/ERP-POS-MIS, AI4SE end date Nov 2026, StuRa term and committee)
+#   EDTH: 140 KB CNN, no GPU, Pi 4 run .................. README of jg512/drone-track-core-public;
+#   3rd place PLATH challenge .......................... confirmed by Jan, 2026-12-05
 #   (updated 2026-12-12 from Jan's LinkedIn profile: title Software Engineer, thesis starts Jan 2027,
 #    master's expected mid-2027, B.Sc. final grade and Spanish removed, Juniorstudium course list)
 # Deliberately NOT claimed: "one of Germany's biggest private marinas" (no source says this);
