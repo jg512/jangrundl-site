@@ -89,9 +89,10 @@ EXPERIENCE = [
     ),
     dict(
         org="Ossinity GmbH", url="https://de.linkedin.com/company/ossinity",
-        role="AI Developer", when="Nov 2025 - Jun 2026", where="Rostock, Germany",
+        role="AI Helper", when="Feb 2026 - Jun 2026", where="Rostock, Germany",
         bullets=[
             "Helped build medical AI systems at a Rostock startup: prepared and annotated the datasets (MRI scans in 3D Slicer), then tested and benchmarked the models in Python.",
+            "Started helping out informally around November 2025, before the contract began in February; took on more responsibility as colleagues left before the company's insolvency.",
         ],
     ),
     dict(
