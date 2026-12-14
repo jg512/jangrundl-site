@@ -92,7 +92,7 @@ EXPERIENCE = [
         role="AI Helper", when="Feb 2026 - Jun 2026", where="Rostock, Germany",
         bullets=[
             "Helped build medical AI systems at a Rostock startup: prepared and annotated the datasets (MRI scans in 3D Slicer), then tested and benchmarked the models in Python.",
-            "Started helping out informally around November 2025, before the contract began in February; took on more responsibility as colleagues left before the company's insolvency.",
+            "Started helping out informally before the official start; took on more responsibility as colleagues left before the company's insolvency.",
         ],
     ),
     dict(
@@ -109,13 +109,6 @@ EXPERIENCE = [
             "Planned and taught courses for 30+ school students per semester: Introduction to Mathematics, "
             "Introduction to Programming (C and Python) and Logic.",
             "Wrote the course materials.",
-        ],
-    ),
-    dict(
-        org="Freelance", url=None,
-        role="Web Developer & IT Specialist", when="Feb 2022 - Oct 2023", where="Remote",
-        bullets=[
-            "Built and looked after websites for small businesses and clubs.",
         ],
     ),
 ]
