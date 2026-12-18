@@ -165,7 +165,7 @@ OPEN_SOURCE = [
 EDUCATION = [
     ("University of Rostock", "M.Sc. Computer Science, focus on cloud computing, cybersecurity and network "
      "security, AI, cyber-physical systems and computer architectures for AI",
-     "Oct 2025 - Present", "Current average 1.6 (German scale); expected mid-2027"),
+     "Oct 2025 - Present", "Expected mid-2027"),
     ("University of Rostock", "B.Sc. Computer Science",
      "Oct 2020 - Oct 2025", "Thesis grade 1.3; extended while working to support family"),
     ("Schulcampus Evershagen, Rostock", "Abitur", "until Jun 2020", None),
@@ -349,8 +349,8 @@ def build():
 #   13 practice partners, 60+ students ................. thefutureliving.com
 #   Top 3 of the case .................................. Jan's LinkedIn profile, 2026-12-12
 #   30+ pupils per semester ............................ Jan, this session
-#   grades 1.6 / thesis 1.3 ............................ Jan's LinkedIn profile (B.Sc. final grade deliberately left out)
-#   (updated 2026-11-20 from Jan's LinkedIn profile: M.Sc. average now 1.6 and new focus areas;
+#   B.Sc. thesis grade 1.3 ............................ Jan's LinkedIn profile (B.Sc. final grade deliberately left out)
+#   (updated 2026-11-20 from Jan's LinkedIn profile: new M.Sc. focus areas;
 #    Fraunhofer IGD master's thesis, Juniorstudium tutor SoSe27, freelance web work,
 #    Hohe Duene title/ERP-POS-MIS, AI4SE end date Nov 2026, StuRa term and committee)
 #   EDTH: 140 KB CNN, no GPU, Pi 4 run .................. README of jg512/drone-track-core-public;
