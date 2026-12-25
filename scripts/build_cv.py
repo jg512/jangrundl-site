@@ -82,7 +82,7 @@ EXPERIENCE = [
         role="AI Helper", when="Feb 2026 - Jun 2026", where="Rostock, Germany",
         bullets=[
             "Helped build medical AI systems at a Rostock startup: prepared and annotated the datasets (MRI scans in 3D Slicer), then tested and benchmarked the models in Python.",
-            "Started helping out informally before the official start; took on more responsibility as colleagues left before the company's insolvency.",
+            "Started helping out informally before the official start; took on more responsibility during my time there.",
         ],
     ),
     dict(
@@ -208,7 +208,7 @@ def section(pdf, title):
     rule(pdf, gap_before=0.8, gap_after=2.0)
 
 
-def entry(pdf, org, role, when, where=None, url=None, bullets=(), keep=26):
+def entry(pdf, org, role, when, where=None, url=None, bullets=(), keep=35):
     """One experience/project block. `keep` mm of room needed before it starts."""
     if pdf.get_y() > pdf.h - keep:
         pdf.add_page()
