@@ -150,14 +150,6 @@ OPEN_SOURCE = [
             "In use in a year-long animal behaviour study in the barn.",
         ],
     ),
-    dict(
-        org="ArbiterMed-MCP", url="https://github.com/jg512/ArbiterMed-MCP",
-        role="MCP server for evidence-based medical research", when="2026",
-        bullets=[
-            "Extracts hazard ratios and p-values from studies as structured data and rates how directly a "
-            "study answers the question asked (PICO directness). No dependencies.",
-        ],
-    ),
 ]
 
 EDUCATION = [
