@@ -1,0 +1,14 @@
+# Shared
+google-genai>=1.0.0      # current Google Gen AI SDK (replaces google-generativeai)
+pydantic>=2.0.0          # structured-output schemas for Gemini
+
+# Instagram carousel tool (scripts/instagram_post.py)
+pillow>=10.0.0           # image rendering
+
+# CV PDF (scripts/build_cv.py)
+fpdf2>=2.7.0             # PDF builder
+
+# Open Graph card and the JG mark (scripts/build_og.py, scripts/build_icons.py)
+# pillow, already required above, does the rasterising
+fonttools>=4.40.0        # glyph outlines for the favicon, variable-font instancing
+cairosvg>=2.7.0          # renders favicon.svg to icon.png; needs system libcairo2
